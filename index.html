@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jai Mata Ji Farsan &amp; Sweets</title>
+<meta name="claude:search" content="An immersive scroll-driven website for a Gujarati farsan and street-food shop in Rajajinagar, Bengaluru. A large illustrated vada pav comes apart layer by layer as you scroll, and each layer leads into the menu, the photo gallery, the storefront and the shop's address. Dark editorial look with saffron, chilli red and oversized type, like an award-site food campaign.">
+<meta name="description" content="Jai Mata Ji Farsan & Sweets, Rajajinagar, Bengaluru — vada pav, dabeli, pav bhaji, Gujarati farsan and traditional snacks and sweets.">
+<meta name="theme-color" content="#160d0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M8 26C8 12 20 6 30 6s22 6 22 20Z' fill='%23c57a35'/%3E%3Cellipse cx='30' cy='35' rx='20' ry='7' fill='%23e9a43a'/%3E%3Cpath d='M8 43h44v7c0 3-2 4-5 4H13c-3 0-5-1-5-4Z' fill='%23b8692c'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- LOADER: brand signature, real load progress -->
+<div class="loader" id="loader" aria-hidden="true">
+  <p class="loader-mark"><span>Jai Mata Ji</span> <span>Farsan &amp; Sweets</span></p>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+  <p class="loader-count"><span id="loaderPct">0</span>%</p>
+</div>
+
+<a class="skip" href="#signature">Skip to the menu</a>
+
+<!-- NAV: each link is an ingredient -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Jai Mata Ji Farsan and Sweets, back to top">
+    <span class="brand-k" lang="kn">ಜೈ ಮಾತಾಜಿ</span>
+    <span class="brand-e">Jai Mata Ji<br>Farsan &amp; Sweets</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList"><span></span><span></span><b class="sr">Menu</b></button>
+  <nav aria-label="Sections">
+    <ol class="nav-list" id="navList">
+      <li><a href="#top" data-sec="top"><i class="ic ic-pav"></i>Top pav<small>Intro</small></a></li>
+      <li><a href="#signature" data-sec="signature"><i class="ic ic-vada"></i>Batata vada<small>Street food</small></a></li>
+      <li><a href="#farsaan" data-sec="farsaan"><i class="ic ic-chutney"></i>Chutneys<small>Farsaan</small></a></li>
+      <li><a href="#specialities" data-sec="specialities"><i class="ic ic-masala"></i>Masala<small>Specialities</small></a></li>
+      <li><a href="#visit" data-sec="visit"><i class="ic ic-stack"></i>The whole pav<small>Gallery &amp; visit</small></a></li>
+    </ol>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- 01 · THE TOP PAV — hero, pinned. The vada pav opens on scroll. -->
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="hero-ghost" lang="kn" aria-hidden="true">ವಡಾ ಪಾವ್</div>
+  <div class="hero-type">
+    <h1 class="hero-h"><span class="l1"><span>Not just</span> <span>a snack.</span></span><span class="l2"><span>A culture.</span></span></h1>
+    <p class="hero-sub">An irresistible taste of India's favourite street-food tradition.</p>
+    <p class="hero-tag"><span>Signature speciality</span><b>₹35</b></p>
+  </div>
+
+  <div class="stage-wrap" id="stageWrap">
+    <div class="sun" id="sun"></div>
+    <div class="stage" id="stage" role="img" aria-label="A vada pav: soft pav, red garlic chutney, a golden batata vada, green chutney and a fried green chilli">
+      <div class="shadow" id="shadow"></div>
+      <div class="layer L-chilli" data-l="chilli"></div>
+      <div class="layer L-bottom" data-l="bottom"></div>
+      <div class="layer L-hari" data-l="hari"></div>
+      <div class="layer L-vada" data-l="vada"></div>
+      <div class="layer L-lasun" data-l="lasun"></div>
+      <div class="layer L-top" data-l="top"></div>
+      <ol class="tags" id="tags" aria-label="The layers, and where each one leads">
+        <li data-for="top"><a href="#about"><b>Top pav</b><span>Who we are</span></a></li>
+        <li data-for="lasun"><a href="#signature"><b>Lasun chutney</b><span>Street food</span></a></li>
+        <li data-for="vada"><a href="#signature"><b>Batata vada</b><span>The signature five</span></a></li>
+        <li data-for="hari"><a href="#farsaan"><b>Hari chutney</b><span>Gujarati farsaan</span></a></li>
+        <li data-for="bottom"><a href="#visit"><b>Bottom pav</b><span>Come to the shop</span></a></li>
+      </ol>
+    </div>
+
+  </div>
+
+  <p class="cue" id="cue"><span>Scroll to open it up</span><i></i></p>
+</section>
+
+<!-- 02 · THE BATATA VADA — signature street food -->
+<section class="sig" id="signature" aria-labelledby="sigH">
+  <div class="sig-head">
+    <p class="layer-no">Layer two · the batata vada</p>
+    <h2 id="sigH">Street food,<br>the signature five.</h2>
+    <p class="lede">Hot from the counter, eaten standing up. Vada pav comes first — the other four follow close behind.</p>
+  </div>
+  <ol class="sig-list" id="sigList"></ol>
+  <figure class="sig-float" id="sigFloat" aria-hidden="true"><img alt="" id="sigFloatImg"></figure>
+  <svg class="drip" id="drip" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path fill="#c8321e" d="M0 160 L0 40 C60 40 70 90 90 120 C110 150 130 150 140 110 C150 70 170 40 240 40 C330 40 340 60 360 100 C376 132 400 132 410 96 C420 60 470 40 560 40 C640 40 650 70 670 130 C686 160 714 160 724 120 C734 80 760 40 860 40 C940 40 960 60 980 90 C996 116 1016 116 1026 86 C1036 56 1080 40 1160 40 C1240 40 1250 76 1270 110 C1286 138 1310 138 1320 104 C1330 70 1360 40 1440 40 L1440 160 Z"/><path fill="#4a1119" transform="translate(0 16)" d="M0 160 L0 40 C60 40 70 90 90 120 C110 150 130 150 140 110 C150 70 170 40 240 40 C330 40 340 60 360 100 C376 132 400 132 410 96 C420 60 470 40 560 40 C640 40 650 70 670 130 C686 160 714 160 724 120 C734 80 760 40 860 40 C940 40 960 60 980 90 C996 116 1016 116 1026 86 C1036 56 1080 40 1160 40 C1240 40 1250 76 1270 110 C1286 138 1310 138 1320 104 C1330 70 1360 40 1440 40 L1440 160 Z"/></svg>
+</section>
+
+<!-- 03 · THE CHUTNEYS — Gujarati farsaan -->
+<section class="far" id="farsaan" aria-labelledby="farH">
+  <div class="far-grid">
+    <div class="far-side">
+      <p class="layer-no">Layer three · the chutneys</p>
+      <h2 id="farH">Gujarati farsaan.</h2>
+      <p class="lede">The crunch on our shelves — khakhra to kachariyu. Thirty favourites, packed and ready to take home.</p>
+      <label class="find"><span class="sr">Find a snack</span>
+        <input id="find" type="search" placeholder="Find a snack — try “gathiya”" autocomplete="off">
+      </label>
+      <p class="find-count" id="findCount" aria-live="polite"></p>
+      <figure class="far-photo"><img src="photos/namkeen-shelves.webp" alt="Shelves stacked with packets of namkeen and farsan" loading="lazy" width="1009" height="681"><figcaption>On the shelves, Rajajinagar</figcaption></figure>
+    </div>
+    <ol class="far-list" id="farList"></ol>
+  </div>
+</section>
+
+<!-- 04 · THE MASALA — traditional specialities -->
+<section class="mas" id="specialities" aria-labelledby="masH">
+  <canvas class="masala" id="masala" aria-hidden="true"></canvas>
+  <div class="mas-in">
+    <p class="layer-no">Layer four · the masala</p>
+    <h2 id="masH">Traditional specialities.</h2>
+    <ul class="mas-list" id="masList"></ul>
+    <div class="more">
+      <p class="more-big">And much more…</p>
+      <p class="more-sub">Visit our store to explore the complete selection.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · THE COMPLETE VADA PAV — about, gallery, shop, contact -->
+<div id="visit">
+
+<section class="about" id="about" aria-labelledby="aboutH">
+  <div class="about-mark" id="aboutMark"></div>
+  <div class="about-text">
+    <p class="layer-no">Layer five · the whole vada pav</p>
+    <h2 id="aboutH">A farsan shop on 17th B Main Road.</h2>
+    <p>Jai Mata Ji Farsan and Sweets is a neighbourhood shop in the 5th Block of Rajajinagar, Bengaluru. Stop for a vada pav at the counter, and leave with a bag of khakhra, gathiya or chevdo for home.</p>
+    <p>Indian street-food favourites, Gujarati farsan, and traditional snacks and sweets — all under one bright yellow signboard.</p>
+  </div>
+</section>
+
+<section class="gal" id="gallery" aria-labelledby="galH">
+  <div class="gal-head">
+    <h2 id="galH">The gallery.</h2>
+    <p class="lede">Photographs from the shop and its counter. Tap any picture to see it full screen.</p>
+  </div>
+  <div class="gal-grid" id="galGrid"></div>
+</section>
+
+<section class="shop" id="shop" aria-labelledby="shopH">
+  <div class="shop-frame"><img id="shopImg" alt="" loading="lazy"></div>
+  <div class="shop-cap">
+    <h2 id="shopH">From the screen<br>to the street.</h2>
+    <p>No. 771, 59th Cross — look for the yellow sign that says <span lang="kn">ವಡಾ ಪಾವ್</span>.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="conH">
+  <div class="con-grid">
+    <div>
+      <h2 id="conH">Come by.</h2>
+      <address class="addr">
+        <strong>Jai Mata Ji Farsan and Sweets</strong>
+        771, 59th Cross, 17th B Main Road,<br>
+        5th Block, Rajajinagar,<br>
+        Bengaluru, Karnataka 560010, India.
+      </address>
+      <div class="con-actions">
+        <a class="btn" id="dirBtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jai%20Mataji%20Farsan%20and%20Sweets%2C%20771%2C%2059th%20Cross%2C%2017th%20B%20Main%20Road%2C%205th%20Block%2C%20Rajajinagar%2C%20Bengaluru%20560010" target="_blank" rel="noopener">Get directions <span aria-hidden="true">↗</span></a>
+        <button class="btn ghost" id="copyAddr" type="button">Copy address</button>
+      </div>
+      <dl class="facts">
+        <div><dt>Phone</dt><dd><a href="tel:+918951178941">+91 89511 78941</a><small>As printed on the shop signboard</small></dd></div>
+        <div><dt>Hours</dt><dd>Please call or visit for current timings.</dd></div>
+      </dl>
+    </div>
+    <div class="map" id="map">
+      <div class="map-art" aria-hidden="true">
+        <svg viewBox="0 0 400 300"><g stroke="#e8d9bd" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-10 90 H410"/><path d="M-10 210 H410"/><path d="M120 -10 V310"/><path d="M290 -10 V310"/></g><g stroke="#e8d9bd" stroke-width="4" fill="none"><path d="M-10 150 H410"/><path d="M205 -10 V310"/><path d="M40 -10 L380 310" opacity=".6"/></g><circle cx="205" cy="150" r="34" fill="#c8321e" opacity=".18"/><path d="M205 112 c-16 0 -26 12 -26 26 c0 20 26 44 26 44 s26 -24 26 -44 c0 -14 -10 -26 -26 -26z" fill="#c8321e"/><circle cx="205" cy="138" r="9" fill="#f6eddc"/></svg>
+        <p>17th B Main Road · 59th Cross</p>
+      </div>
+      <button class="btn small" id="loadMap" type="button">Show the live map here</button>
+    </div>
+  </div>
+  <footer class="foot">
+    <p class="foot-k" lang="kn">ಜೈ ಮಾತಾಜಿ ಫರ್ಸಾನ್ ಅಂಡ್ ಸ್ವೀಟ್ಸ್</p>
+    <p>© <span id="yr"></span> Jai Mata Ji Farsan and Sweets, Rajajinagar, Bengaluru. Photographs supplied by the business. Vada pav illustration drawn in code for this site.</p>
+  </footer>
+</section>
+
+</div>
+</main>
+
+<!-- Full-screen photo viewer -->
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-x" id="lbX" type="button" aria-label="Close">×</button>
+  <button class="lb-p" id="lbP" type="button" aria-label="Previous photo">←</button>
+  <button class="lb-n" id="lbN" type="button" aria-label="Next photo">→</button>
+</dialog>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
